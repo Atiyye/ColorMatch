@@ -10,7 +10,7 @@ public class GameManager : MonoBehaviour
     public List<ColorData> allColorDatas;
     
     [Header("Box Item Settings")]
-    [SerializeField] private float itemScale = 0.8f;
+    [SerializeField] private float itemScale = .6f;
     [SerializeField] private float itemOffsetX = 25f;
 
     private int targetBoxCount;
@@ -55,13 +55,11 @@ public class GameManager : MonoBehaviour
     {
         Transform itemTransform = droppedItem.transform;
         
-        // Nesneyi kutunun içine taşıyoruz
         itemTransform.SetParent(targetBox.ItemDropPoint, false);
         itemTransform.localScale = Vector3.one * itemScale;
 
         if (itemTransform is RectTransform itemRect)
         {
-            // Kutunun içerisindeki mevcut sıra numarasına göre sağa veya sola konumlandırıyoruz
             int itemIndex = targetBox.ItemDropPoint.childCount - 1;
             float targetX = (itemIndex == 0) ? -itemOffsetX : itemOffsetX;
 
@@ -69,7 +67,6 @@ public class GameManager : MonoBehaviour
             itemRect.localRotation = Quaternion.identity;
         }
 
-        // Sürükleme etkileşimini kapatıyoruz
         if (droppedItem.TryGetComponent<CanvasGroup>(out var canvasGroup))
         {
             canvasGroup.blocksRaycasts = false;

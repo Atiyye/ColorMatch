@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55a019de641967241b3952c2bde707c7, type: 3}
+  m_Name: PurpleData
+  m_EditorClassIdentifier: 
+  colorName: Purple
+  boxColor: {r: 0.6976047, g: 0.5208259, b: 0.8301887, a: 0}
+  objectSprites:
+  - {fileID: 21300000, guid: a3f3185cee424234ea785c194d597d2e, type: 3}
+  - {fileID: 21300000, guid: 976e15aeda8a6674daed94b423a7d9a1, type: 3}
+  - {fileID: 21300000, guid: c2e5abbe1542bfb40a708f7964463ac7, type: 3}
+  - {fileID: 21300000, guid: 76ea9bafe8b7af84dac4c7fe3f166bb0, type: 3}
+  - {fileID: 21300000, guid: 858d0d008d9a7c2458a6a7c7f37d95ee, type: 3}
+  - {fileID: 21300000, guid: 7c2f686c50abdbf4692339b6371d3f8e, type: 3}
+  - {fileID: 21300000, guid: 5732f2eb59ee14d48abc50d83a3f863e, type: 3}

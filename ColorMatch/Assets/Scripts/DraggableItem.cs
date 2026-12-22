@@ -50,7 +50,7 @@ public class DraggableItem : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
         transform.SetParent(canvas.transform, true);
         
         canvasGroup.blocksRaycasts = false;
-        transform.localScale = Vector3.one * 1.15f; 
+        transform.localScale = Vector3.one * 1.2f; 
     }
 
     public void OnDrag(PointerEventData eventData)

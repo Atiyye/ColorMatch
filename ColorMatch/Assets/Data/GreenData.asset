@@ -13,10 +13,14 @@ MonoBehaviour:
   m_Name: GreenData
   m_EditorClassIdentifier: 
   colorName: Green
-  boxColor: {r: 0.3647059, g: 0.83137256, b: 0.627451, a: 0}
+  boxColor: {r: 0.43614277, g: 0.764151, b: 0.4819114, a: 0}
   objectSprites:
-  - {fileID: 21300000, guid: c0981594231849449bf21ecfebdb3382, type: 3}
-  - {fileID: 21300000, guid: c3dc6b23dfac9b641b8827b4fcfb427f, type: 3}
-  - {fileID: 21300000, guid: efbf9fccc680ca046a701687211fc58d, type: 3}
-  - {fileID: 21300000, guid: 69a9b25ebc0e49e49bb9c4790df41c55, type: 3}
-  - {fileID: 21300000, guid: 31b6d9795cd6fa444aa83b52ac980b42, type: 3}
+  - {fileID: 21300000, guid: ae2aefa1fc7e24e4b8c4e5af674a395b, type: 3}
+  - {fileID: 21300000, guid: 4865278d004ccff4ebb16b9f075a81c1, type: 3}
+  - {fileID: 21300000, guid: b12b09b223f3d014cbbbf4ed63827982, type: 3}
+  - {fileID: 21300000, guid: 8c9b58041e1f19142874a6dd4d592418, type: 3}
+  - {fileID: 21300000, guid: 31fae948b9989d24280449cc435d7561, type: 3}
+  - {fileID: 21300000, guid: 79f05d36ec795d64597cd16b13786089, type: 3}
+  - {fileID: 21300000, guid: 9a6d553cc9e68174eb13a0adc61b4863, type: 3}
+  - {fileID: 21300000, guid: acb16dc6d0eac3f41bd72376950f5b4b, type: 3}
+  - {fileID: 21300000, guid: 569272128b36dd14ab6e7cca53ad2e5b, type: 3}
